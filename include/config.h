@@ -2,8 +2,8 @@
 #define CONFIG_H
 
 // WiFi Configuration
-#define WIFI_SSID "YOUR_WIFI_SSID"  // Replace with your WiFi network name
-#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"  // Replace with your WiFi password
+#define WIFI_SSID "hartnett x"  // Note: space, not underscore
+#define WIFI_PASSWORD "Thisiscaseyshouse815"
 
 // Kiln API Configuration
 #define KILN_API_BASE_URL "10.0.0.252"

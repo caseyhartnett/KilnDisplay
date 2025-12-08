@@ -54,3 +54,6 @@ if ($systemPath -notlike "*$gitPath*") {
 Write-Host "`nCurrent Git version:" -ForegroundColor Cyan
 & "$gitPath\git.exe" --version
 
+
+
+

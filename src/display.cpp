@@ -39,7 +39,7 @@ void DisplayManager::init() {
     
     // Portrait orientation - rotation 2 is portrait (240x320) flipped 180 degrees
     // Rotation 0 = normal, Rotation 2 = flipped 180 degrees
-    tft.setRotation(2);  // Flipped 180 degrees
+    tft.setRotation(0);  // Normal orientation
     Serial.println("Rotation set to portrait (2) - flipped 180 degrees");
     
     // Test with colors
@@ -512,3 +512,5 @@ void DisplayManager::updateErrorDisplay() {
         }
     }
 }
+
+

@@ -188,3 +188,6 @@ void ApiClient::disconnect() {
     http.end();
     WiFi.disconnect();
 }
+
+
+

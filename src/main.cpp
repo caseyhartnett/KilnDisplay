@@ -240,3 +240,6 @@ void calculateGraphBounds(float* temps, int count, float& minTemp, float& maxTem
     Serial.print(" to ");
     Serial.println(maxTemp);
 }
+
+
+
